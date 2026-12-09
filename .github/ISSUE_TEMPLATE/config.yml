@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://json.schemastore.org/github-issue-config.json
+blank_issues_enabled: true
+contact_links:
+  - name: Shareaza (Prev-I fork) issues
+    url: https://github.com/Prev-I/Shareaza/issues
+    about: Problems with Shareaza itself, not with installing it through Scoop, go here.
+  - name: Scoop Community Support
+    url: https://github.com/ScoopInstaller/Scoop/discussions
+    about: Please ask Scoop related questions here.
